@@ -1,6 +1,6 @@
 # Customer Analytics & Churn Prediction Platform
 
-**Author:** Pratham and Ansh
+**Author:**Madhusudan sharma
 
 An end-to-end customer analytics and churn-prediction platform built on the
 **theLook eCommerce** dataset, using a lightweight, fully local data stack:
